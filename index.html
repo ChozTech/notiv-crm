@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notiv CRM</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="firebase.js"></script>
+</head>
+<body>
+  <div class="login-container" id="login-screen">
+    <h1>Welcome to Notiv CRM</h1>
+    <button id="google-login">Sign in with Google</button>
+  </div>
+
+  <div class="dashboard hidden" id="main-app">
+    <nav>
+      <ul>
+        <li onclick="switchTab('dashboard')">Dashboard</li>
+        <li onclick="switchTab('contacts')">Contacts</li>
+        <li onclick="switchTab('tasks')">Tasks</li>
+        <li onclick="switchTab('calendar')">Calendar</li>
+        <li onclick="switchTab('ticker')">Startup Ticker</li>
+        <li onclick="switchTab('newsletter')">Newsletter</li>
+      </ul>
+      <button id="logout">Logout</button>
+    </nav>
+
+    <main>
+      <section id="dashboard" class="tab active"><h2>🚀 Dashboard</h2></section>
+      <section id="contacts" class="tab"><h2>👥 CRM Contacts</h2></section>
+      <section id="tasks" class="tab"><h2>✅ Task Manager</h2></section>
+      <section id="calendar" class="tab"><h2>📅 Calendar</h2></section>
+      <section id="ticker" class="tab"><h2>📡 Startup Ticker</h2></section>
+      <section id="newsletter" class="tab"><h2>📬 Newsletter & Resources</h2></section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
